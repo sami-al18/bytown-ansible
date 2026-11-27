@@ -1,0 +1,3 @@
+Q1: Idempotent means I declare a state I want, ansible checks the current state of the system against my desired state. In the lab the output after running 3c "ansible-playbook site.yml | tee evidence/part3-run2.txt" is idempotent because all changed become = 0 after the second run
+Q2: ping failed before the raw bootstrap command because docker containers did not have python installed
+Q3: The reload nginx did not run because handler did not run during the second playbook so no changes done, handler only runs when notified by a task that reports a change

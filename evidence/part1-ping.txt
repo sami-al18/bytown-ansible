@@ -1,0 +1,12 @@
+bytown-db1-26 | SUCCESS => {
+    "changed": false,
+    "ping": "pong"
+}
+bytown-web2-26 | SUCCESS => {
+    "changed": false,
+    "ping": "pong"
+}
+bytown-web1-26 | SUCCESS => {
+    "changed": false,
+    "ping": "pong"
+}
